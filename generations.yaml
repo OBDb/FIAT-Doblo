@@ -1,0 +1,16 @@
+references:
+  - "https://en.wikipedia.org/wiki/Fiat_Doblò"
+
+generations:
+  - name: "First Generation (Type 223)"
+    start_year: 2000
+    end_year: 2010
+    description: "Compact van and leisure activity vehicle with gasoline, natural gas and Multijet diesel engines."
+  - name: "Second Generation (Type 263)"
+    start_year: 2010
+    end_year: 2022
+    description: "Compact van and leisure activity vehicle, also sold as the Opel Combo and Ram ProMaster City, with gasoline and Multijet diesel engines."
+  - name: "Third Generation (K9)"
+    start_year: 2022
+    end_year: null
+    description: "Compact van on the Stellantis K9 platform shared with the Citroën Berlingo, with PureTech gasoline, BlueHDi diesel and battery-electric powertrains."
